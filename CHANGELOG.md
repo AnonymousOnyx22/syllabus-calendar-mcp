@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased
+## 0.1.3
+
+- Update dependencies, including the MCP SDK (1.32.3), TypeScript 7.1 and Vitest 5.1.
 
 - build_ics has a new optional timezone input, an IANA name such as America/Toronto. With it, timed events and weekly classes carry a TZID, so they do not shift in Google Calendar, Apple Calendar or Outlook for students in another zone. The file does not include a VTIMEZONE block, and all day events are not affected. Without timezone, the file is the same as before.
 

@@ -1,6 +1,6 @@
 {
   "name": "syllabus-calendar-mcp",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Syllabus to Calendar MCP server: turn syllabus text into calendar events and an ics file, expand recurring classes and merge calendars. Works offline, no account.",
   "type": "module",
   "main": "build/src/index.js",
@@ -63,12 +63,12 @@
   },
   "mcpName": "io.github.AnonymousOnyx22/syllabus-calendar-mcp",
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.32.1",
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "^26.6.5",
-    "typescript": "^7.0.2",
-    "vitest": "^5.0.5"
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
   }
 }
