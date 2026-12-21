@@ -9,7 +9,7 @@
     "source": "github"
   },
   "homepage": "https://github.com/AnonymousOnyx22/syllabus-calendar-mcp",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "maintainers": [
     "AnonymousOnyx22"
   ],
@@ -149,11 +149,16 @@
         "name": "expand_recurring_classes",
         "arguments": {
           "course": "BIO 101",
-          "weekdays": ["Tuesday", "Thursday"],
+          "weekdays": [
+            "Tuesday",
+            "Thursday"
+          ],
           "start_date": "2026-09-08",
           "end_date": "2026-12-10",
           "start_time": "10:00",
-          "reading_weeks": ["2026-10-12 to 2026-10-16"]
+          "reading_weeks": [
+            "2026-10-12 to 2026-10-16"
+          ]
         }
       },
       "output": "24 class meetings for BIO 101 from Sep 08, 2026 to Dec 10, 2026.\n\n- Tue Sep 08, 2026 10:00\n- Thu Sep 10, 2026 10:00\n\nSkipped:\n\n- Mon Oct 12, 2026 (reading week)\n- Tue Oct 13, 2026 (reading week)",
@@ -177,7 +182,15 @@
               },
               "type": {
                 "type": "string",
-                "enum": ["assignment", "exam", "quiz", "lab", "reading", "class", "other"]
+                "enum": [
+                  "assignment",
+                  "exam",
+                  "quiz",
+                  "lab",
+                  "reading",
+                  "class",
+                  "other"
+                ]
               },
               "date": {
                 "type": "string"
@@ -295,7 +308,9 @@
               "date": "2026-09-15"
             }
           ],
-          "reminders_minutes": [1440]
+          "reminders_minutes": [
+            1440
+          ]
         }
       },
       "output": "Built a calendar with 1 event, 0 classes and 0 class meetings. The file passed every check.\n\n```ics\nBEGIN:VCALENDAR\n...",
